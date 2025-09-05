@@ -4,7 +4,6 @@ import logo from "../logo.jpg";
 import TestimonialsCarousel from './TestimonialsCarousel';
 
 
-
 const Homepage = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [currentSlide, setCurrentSlide] = useState(0);
@@ -384,8 +383,11 @@ const Homepage = () => {
             <div className={`relative ${isVisible.mission ? 'animate-in slide-in-from-right-8' : ''}`}>
               <div className="relative">
                 <div className="w-full h-96 bg-gradient-to-br from-indigo-100 to-cyan-100 rounded-3xl"></div>
-                <div className="absolute inset-4 bg-gradient-to-br from-indigo-200/50 to-cyan-200/50 rounded-2xl backdrop-blur-sm"></div>
-                
+                  {/* <div
+                    className="absolute inset-4 h-full w-full bg-gradient-to-br from-indigo-200/50 to-cyan-200/50 rounded-2xl backdrop-blur-sm"
+                  ></div>   */}
+                  <div className="absolute inset-4 h-full w-full rounded-2xl backdrop-blur-sm bg-cover bg-center" style={{ backgroundImage: "url('/mental-health-mission.jpg')" }} ></div>
+              
                 {/* Floating Stats Cards */}
                 <div className="absolute -top-6 -right-6 bg-white p-6 rounded-2xl shadow-xl">
                   <div className="flex items-center space-x-3">
